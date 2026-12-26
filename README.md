@@ -3,7 +3,6 @@
 Patient-level heart murmur classification with CNNs, BiLSTMs, and a CRNN ensemble.
 
 - [Presentation slides (PDF)](presentation_slides.pdf)
-- [Group self-assessment (XLSX)](AC2_2627_GroupEvaluation.xlsx)
 - Competition predictions from the CRNN ensemble: [`PL1_G06_test_results.csv`](PL1_G06_test_results.csv).
 
 
